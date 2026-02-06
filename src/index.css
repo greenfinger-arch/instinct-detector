@@ -1,0 +1,11 @@
+/* 기본 여백 제거 및 배경색 설정 */
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  background-color: #001f3f; /* 우리가 정한 남색 배경 */
+}
+
+#root {
+  min-height: 100vh;
+}
