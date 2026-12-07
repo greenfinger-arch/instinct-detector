@@ -2,6 +2,7 @@
   "name": "instinct-detector",
   "version": "0.1.0",
   "private": true,
+  "homepage": "/instinct-detector",
   "dependencies": {
     "framer-motion": "^10.0.0",
     "lucide-react": "^0.263.1",
